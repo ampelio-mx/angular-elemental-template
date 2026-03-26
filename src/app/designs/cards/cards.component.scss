@@ -1,0 +1,170 @@
+.personal-information-my-pet-care-client__container--form {
+    border: 1px solid cyan;
+
+    .personal-information-my-pet-care-client__row--form {
+        border: 1px solid fuchsia;
+
+        .personal-information-my-pet-care-client__column--form {
+            height: 30vh;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid greenyellow;
+            .shadow-box,
+            .gradient-box,
+            .boton-box {
+                width: 20vh;
+                height: 20vh;
+            }
+
+            
+
+            .shadow-box-one {
+                box-shadow: 2px 2px 6px 3px rgba(135,135,135,1),
+                            -2px -2px 6px 3px rgba(135,135,135,1);
+
+            }
+
+            .shadow-box-two {
+                   box-shadow: 2px 2px 6px 3px rgba(135,135,135,0.80),
+                            -2px -2px 6px 3px rgba(135,135,135,0.80);
+            }
+
+            .shadow-box-three {
+                    box-shadow: 2px 2px 6px 3px rgba(135,135,135,0.70),
+                            -2px -2px 6px 3px rgba(135,135,135,0.70);
+            }
+
+            .shadow-box-four {
+                    box-shadow: 2px 2px 6px 3px rgba(135,135,135,0.60),
+                            -2px -2px 6px 3px rgba(135,135,135,0.60);
+            }
+
+            .shadow-box-five {
+                    box-shadow: 2px 2px 6px 3px rgba(135,135,135,0.50),
+                            -2px -2px 6px 3px rgba(135,135,135,0.50);
+            }
+
+            .shadow-box-six {
+                    box-shadow: 2px 2px 6px 3px rgba(135,135,135,0.40),
+                            -2px -2px 6px 3px rgba(135,135,135,0.40);
+            }
+
+            //
+            .shadow-box-seven {
+                      box-shadow: 2px 2px 12px 6px rgba(135,135,135,1),
+                            -2px -2px 12px 6px rgba(135,135,135,1);
+            }
+            .shadow-box-eigth {
+                      box-shadow: 2px 2px 12px 6px rgba(135,135,135,0.80),
+                            -2px -2px 12px 6px rgba(135,135,135,0.80);
+            }
+            .shadow-box-nine {
+                    box-shadow: 2px 2px 12px 6px rgba(135,135,135,0.70),
+                            -2px -2px 12px 6px rgba(135,135,135,0.70);
+            }
+            .shadow-box-ten {
+                    box-shadow: 2px 2px 12px 6px rgba(135,135,135,0.60),
+                            -2px -2px 12px 6px rgba(135,135,135,0.60);
+            }
+            .shadow-box-eleven {
+                    box-shadow: 2px 2px 12px 6px rgba(135,135,135,0.50),
+                            -2px -2px 12px 6px rgba(135,135,135,0.50);
+            }
+            .shadow-box-twelve {
+                    box-shadow: 2px 2px 12px 6px rgba(135,135,135,0.40),
+                            -2px -2px 12px 6px rgba(135,135,135,0.40);
+            }
+
+            //
+             .gradient-box-one {
+                    background-image: linear-gradient(0deg, rgba(135,135,135,0.5),rgba(135,135,135,1));
+
+            }
+
+            .gradient-box-two {
+                  background-image: linear-gradient(0deg, rgba(135,135,135,0.5)50%,rgba(135,135,135,1)80%);
+            }
+
+            .gradient-box-three {
+                   background-image: linear-gradient(0deg, rgba(135,135,135,0.5)20%,rgba(135,135,135,1)50%);
+            }
+
+            .gradient-box-four {
+                 background-image: linear-gradient(0deg, rgba(135,135,135,0.5)80%,rgba(135,135,135,1)90%);
+            }
+
+            .gradient-box-five {
+                    background-image: linear-gradient(0deg, rgba(135,135,135,0.5)10%,rgba(135,135,135,1)20%);
+            }
+
+            .gradient-box-six {
+                     background-image: linear-gradient(0deg, rgba(135,135,135,0.5)40%,rgba(135,135,135,1)60%);
+            }
+
+                  .gradient-box-seven {
+                    box-shadow: 
+                            inset -1px -1px 4px 6px rgb(88, 88, 88),
+                            inset -3px -3px 8px 10px rgb(127,127,127),
+                            inset -10px -10px 20px 20px rgba(135,135,135,0.7),
+                            inset -20px -20px 25px 30px rgba(135,135,135,0.3),
+                            inset 1px 1px 4px 6px rgb(88, 88, 88),
+                            inset 3px 3px 8px 10px rgb(127,127,127),
+                            inset 10px 10px 20px 20px rgba(135,135,135,0.7),
+                            inset 20px 20px 25px 30px rgba(135,135,135,0.3);
+                            
+                            border-radius: 50%;
+            }
+            .gradient-box-eigth {
+                    box-shadow: inset 0px -12px 12px 6px rgb(80, 80, 80),
+                            inset 0px -20px 20px 10px rgba(135,135,135,0.7),
+                            inset 0px -25px 25px 15px rgba(135,135,135,0.3),
+                            inset 2px 2px 12px 6px rgba(135,135,135,1);
+                            border-radius: 50%;
+            }
+            .gradient-box-nine {
+                    box-shadow: inset -12px -12px 42px 6px rgb(80, 80, 80),
+                    inset 12px 12px 42px 6px rgb(80, 80, 80);
+                            border-radius: 50%;
+
+        }
+        .gradient-box-ten {
+                    background-color: black;
+                    box-shadow: inset -2px -2px 12px 1px rgba(245, 245, 245, 1),
+                    inset 2px 2px 12px 1px rgba(245, 245, 245, 1);
+                    // background-image: linear-gradient(0deg, rgba(135,135,135,0.1)23%,rgba(235,235,235,0.4)25%,rgba(71, 71, 71,0.3)70%);
+
+        }
+        .gradient-box-eleven {
+                    background-color: rgb(207, 207, 207);
+                    box-shadow: 
+                    
+                    inset 3px 3px 3px 3px rgb(0, 0, 0),
+                    inset -3px -3px 3px 3px rgb(0, 0, 0),
+                    inset 6px 6px 1px 8px rgb(88, 88, 88),
+                    inset -6px -6px 1px 8px rgba(88,88,88, 1),
+                    inset 9px 9px 1px 10px rgb(161, 161, 161),
+                    inset -9px -9px 1px 10px rgba(161, 161, 161,1),
+                    inset 8px 8px 22px 22px rgba(62, 62, 62,0.8),
+                    inset -8px -8px 22px 22px rgba(62, 62, 62,0.8);
+            }
+        .gradient-box-twelve {
+                    background-color: rgb(136, 136, 136);
+                    box-shadow: inset -6px -6px 6px 6px rgb(94, 94, 94),
+                    inset 6px 6px 6px 6px rgba(94, 94, 94, 1),
+                    inset -12px -12px 12px 12px rgb(118, 118, 118),
+                    inset 12px 12px 12px 12px rgba(118, 118, 118, 1);
+            }   
+        .boton-box-seven{
+            background-color: rgb(51, 51, 51);
+            box-shadow: 6px 6px 4px 4px rgb(37, 37, 37),
+                        inset  4px  4px 16px 8px rgb(70,70,70),
+                        inset -8px -8px 16px 8px rgb(70,70,70);
+            border-right: 1px solid rgb(100, 100, 100);
+            border-bottom: 1px solid rgb(100, 100, 100);
+            border-radius: 8px;
+        }     
+      }  
+    }
+}
